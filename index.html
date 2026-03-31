@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Houston City College | Cybersecurity AAS Career Map</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .details-enter { animation: fadeIn .25s ease-out; }
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(8px);} to {opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <div class="min-h-screen">
+    <header class="bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+          <div>
+            <p class="uppercase tracking-[0.25em] text-xs text-cyan-300 font-semibold">Houston City College</p>
+            <h1 class="mt-2 text-3xl sm:text-4xl font-extrabold leading-tight">Computer Systems Networking – Cybersecurity Specialization, A.A.S.</h1>
+            <p class="mt-3 text-slate-300 max-w-3xl">This page helps you see your cybersecurity pathway more clearly: what you will learn in each class, the tools you may use, and how each course builds toward your capstone and career goals.</p>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+              <div class="text-cyan-300 font-bold text-xl">60</div>
+              <div class="text-slate-200 text-xs uppercase tracking-wide">Credits</div>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+              <div class="text-cyan-300 font-bold text-xl">2</div>
+              <div class="text-slate-200 text-xs uppercase tracking-wide">Years</div>
+            </div>
+            <div class="bg-white/10 rounded-2xl p-4 border border-white/10 col-span-2 sm:col-span-1">
+              <div class="text-cyan-300 font-bold text-xl">Capstone</div>
+              <div class="text-slate-200 text-xs uppercase tracking-wide">Career launch focus</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        <div class="lg:col-span-2 bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h2 class="text-xl font-bold text-slate-900">How to use this page</h2>
+          <p class="mt-2 text-slate-600">Open a year, open a semester, then click any course card. The panel on the right will show you what you will learn, why the class matters, and the tools you may use along the way.</p>
+        </div>
+        <div class="bg-cyan-50 border border-cyan-200 rounded-2xl p-6 shadow-sm">
+          <h2 class="text-lg font-bold text-cyan-900">Why this matters</h2>
+          <p class="mt-2 text-sm text-cyan-800">Sometimes you register one class at a time without seeing how everything fits together. This page helps you connect your foundations, hands-on tools, and capstone goals.</p>
+        </div>
+      </section>
+
+      <section class="grid grid-cols-1 xl:grid-cols-5 gap-6">
+        <div class="xl:col-span-2 space-y-4" id="curriculum"></div>
+
+        <aside class="xl:col-span-3">
+          <div class="sticky top-4 bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+            <div class="bg-slate-900 px-6 py-4 text-white">
+              <p class="text-xs uppercase tracking-[0.25em] text-cyan-300 font-semibold">Your Course Details</p>
+              <h2 id="detail-title" class="mt-1 text-2xl font-bold">Choose a course</h2>
+              <p id="detail-code" class="text-slate-300 mt-1">Course code and semester information will appear here.</p>
+            </div>
+            <div id="detail-body" class="p-6 details-enter">
+              <div class="rounded-2xl border border-dashed border-slate-300 p-8 text-center bg-slate-50">
+                <p class="text-slate-600">Choose a course card on the left to see what you will learn, the tools you may use, why the class matters for your future, and sample resume language.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const curriculum = [
+      {
+        year: "Year 1",
+        semesters: [
+          {
+            name: "First Semester – Fall",
+            total: 15,
+            courses: [
+              {
+                code: "EDUC 1300",
+                title: "Learning Framework",
+                credits: 3,
+                kind: "Foundation",
+                why: "Helps you learn how to succeed at the college level through time management, study habits, self-direction, and academic confidence.",
+                success: "This class supports your success across the whole program because you will be balancing labs, reading, troubleshooting, and deadlines.",
+                tools: ["Canvas", "Microsoft Word", "Student planning tools"],
+                roles: ["Prepared college learner", "Organized technical student"],
+                skills: ["time management", "goal setting", "academic planning"]
+              },
+              {
+                code: "ENGL 1301",
+                title: "Composition I",
+                credits: 3,
+                kind: "Foundation",
+                why: "Builds your writing, reading, and communication skills.",
+                success: "In cybersecurity, you will need to write reports, document incidents, explain risks, and communicate clearly with both technical and nontechnical audiences.",
+                tools: ["Microsoft Word", "Research databases", "Presentation tools"],
+                roles: ["Technical communicator", "Security analyst"],
+                skills: ["professional writing", "documentation", "research"]
+              },
+              {
+                code: "MATH 1314",
+                title: "College Algebra",
+                credits: 3,
+                kind: "Foundation",
+                why: "Strengthens your logical thinking, pattern recognition, and structured problem-solving.",
+                success: "That same step-by-step thinking will help you with scripting, troubleshooting, analyzing traffic, and understanding technical relationships.",
+                tools: ["Graphing/calculation tools"],
+                roles: ["Analytical problem solver"],
+                skills: ["logic", "pattern recognition", "structured thinking"]
+              },
+              {
+                code: "BCIS 1305 / ITMT 1358",
+                title: "Business Computer Applications OR Windows Client Operating System",
+                credits: 3,
+                kind: "Support / Technical Foundation",
+                why: "In this course, you either strengthen everyday computer productivity skills or build direct operating system knowledge on the Windows side.",
+                success: "Both options support your later cybersecurity work because analysts spend time inside systems, documents, spreadsheets, and operating system settings.",
+                tools: ["Microsoft Excel", "Microsoft Word", "Windows OS tools", "File Explorer", "Task Manager"],
+                roles: ["Desktop support", "Junior IT support", "Technical operations"],
+                skills: ["OS navigation", "file management", "basic productivity tools"]
+              },
+              {
+                code: "ITSC 1307",
+                title: "UNIX Operating System I",
+                credits: 3,
+                kind: "Core",
+                why: "Introduces you to Linux/UNIX navigation, commands, files, permissions, processes, and system basics.",
+                success: "Linux shows up everywhere in cybersecurity: servers, cloud systems, security tools, scripting, and command-line investigations.",
+                tools: ["Ubuntu", "Linux Terminal", "VirtualBox", "NDG NETLAB"],
+                roles: ["Linux support", "SOC analyst", "Systems technician"],
+                skills: ["command line", "file permissions", "process inspection"]
+              }
+            ]
+          },
+          {
+            name: "Second Semester – Spring",
+            total: 17,
+            courses: [
+              {
+                code: "Humanities / Fine Arts Elective",
+                title: "Humanities/Fine Arts Elective",
+                credits: 3,
+                kind: "Foundation",
+                why: "Expands your perspective, interpretation, and human understanding.",
+                success: "Cybersecurity is not only technical. You also need to understand people, ethics, judgment, communication, and impact.",
+                tools: ["Research databases", "Presentation tools"],
+                roles: ["Well-rounded professional"],
+                skills: ["critical thinking", "interpretation", "communication"]
+              },
+              {
+                code: "Social / Behavioral Sciences Elective",
+                title: "Social/Behavioral Sciences Elective",
+                credits: 3,
+                kind: "Foundation",
+                why: "Helps you understand people, behavior, institutions, and society.",
+                success: "That matters in cyber because human behavior, insider risk, phishing, leadership, and organizational response all affect security.",
+                tools: ["Research databases"],
+                roles: ["Risk-aware professional"],
+                skills: ["human factors awareness", "analysis", "contextual thinking"]
+              },
+              {
+                code: "ITNW 1425 / ITCC 1414",
+                title: "Fundamentals of Networking Technologies OR CCNA 1: Introduction to Networks",
+                credits: 4,
+                kind: "Core",
+                why: "Builds your network foundation: devices, topologies, switching, routing, IP addressing, and how systems communicate.",
+                success: "Before you can protect a network, you need to understand how it works.",
+                tools: ["Cisco Packet Tracer", "Cisco NetAcad", "Wireshark"],
+                roles: ["Network technician", "Junior network analyst", "SOC analyst"],
+                skills: ["IP addressing", "network troubleshooting", "device awareness"]
+              },
+              {
+                code: "ITSY 1342",
+                title: "Information Technology Security",
+                credits: 3,
+                kind: "Core",
+                why: "Introduces you to core security ideas such as threats, vulnerabilities, controls, access, authentication, and defense concepts.",
+                success: "This is one of the classes where you begin to think like a security professional instead of just a computer user.",
+                tools: ["CompTIA-aligned labs", "Security configuration tools", "Virtual machines"],
+                roles: ["Security support", "Junior analyst", "Help desk with security awareness"],
+                skills: ["security basics", "threat awareness", "control thinking"]
+              },
+              {
+                code: "COSC 1436",
+                title: "Programming Fundamentals I",
+                credits: 4,
+                kind: "Core Support",
+                why: "Introduces you to the logic of programming: variables, decisions, loops, and structured problem-solving.",
+                success: "Even if you do not plan to become a programmer, this class still helps because scripting and automation matter in IT and cybersecurity.",
+                tools: ["IDE / code editor", "Compiler or interpreter"],
+                roles: ["Automation-minded analyst", "Entry-level developer support"],
+                skills: ["coding logic", "debugging", "automation mindset"]
+              }
+            ]
+          },
+          {
+            name: "Third Semester – Summer",
+            total: 3,
+            courses: [
+              {
+                code: "ITMT 1357",
+                title: "Administering a Windows Server Operating System",
+                credits: 3,
+                kind: "Core",
+                why: "Introduces you to server administration, user and system management, and core enterprise operating system tasks.",
+                success: "Understanding how enterprise Windows systems are configured will help you later recognize weak settings, investigate activity, and understand administrative actions.",
+                tools: ["Windows Server", "Active Directory", "Server Manager", "Group Policy"],
+                roles: ["Systems support", "Junior server admin", "Security operations support"],
+                skills: ["account management", "server administration", "Windows enterprise basics"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        year: "Year 2",
+        semesters: [
+          {
+            name: "First Semester – Fall",
+            total: 13,
+            courses: [
+              {
+                code: "Social / Behavioral Sciences Elective",
+                title: "Social/Behavioral Sciences Elective",
+                credits: 3,
+                kind: "Foundation",
+                why: "Continues building your understanding of the human and organizational side of professional work.",
+                success: "Security incidents always involve people, teams, policies, and behavior, not only technology.",
+                tools: ["Research databases"],
+                roles: ["Context-aware professional"],
+                skills: ["ethical reasoning", "human awareness", "organizational thinking"]
+              },
+              {
+                code: "ITNW 1313",
+                title: "Computer Virtualization",
+                credits: 3,
+                kind: "Core",
+                why: "Introduces you to virtual machines and the idea of running multiple systems in isolated environments.",
+                success: "Virtualization is important for labs, cloud, servers, security testing, and safe experimentation.",
+                tools: ["VirtualBox", "VMware", "Hyper-V"],
+                roles: ["Lab technician", "Systems support", "Cybersecurity student practitioner"],
+                skills: ["VM setup", "sandboxing", "environment management"]
+              },
+              {
+                code: "ITSY 2330",
+                title: "Intrusion Detection",
+                credits: 3,
+                kind: "Core",
+                why: "Teaches you how to recognize suspicious activity, alerts, patterns, and evidence of attacks.",
+                success: "You begin learning how to inspect traffic, interpret signs of malicious behavior, and think like a defender.",
+                tools: ["Wireshark", "Snort", "Security Onion", "TestOut CyberDefense Pro"],
+                roles: ["SOC analyst", "Threat monitoring analyst", "Junior incident responder"],
+                skills: ["packet analysis", "alert review", "attack pattern recognition"]
+              },
+              {
+                code: "ITSY 2401",
+                title: "Firewalls and Network Security",
+                credits: 4,
+                kind: "Core",
+                why: "Shows you how networks are protected using filtering, segmentation, policies, and defensive network controls.",
+                success: "This is where you move from just understanding traffic to actively shaping and protecting it.",
+                tools: ["pfSense", "Firewall labs", "Packet Tracer", "Fortinet / Palo Alto style concepts"],
+                roles: ["Network security technician", "Firewall support", "Security operations"],
+                skills: ["rule creation", "network segmentation", "policy thinking"]
+              }
+            ]
+          },
+          {
+            name: "Second Semester – Spring",
+            total: 12,
+            courses: [
+              {
+                code: "ITSY 2443",
+                title: "Computer System Forensics",
+                credits: 4,
+                kind: "Core",
+                why: "Teaches you how to examine digital evidence, trace activity, and support investigations.",
+                success: "Forensics strengthens your observation, evidence handling, and investigative thinking.",
+                tools: ["Autopsy", "FTK-style concepts", "Disk and log analysis tools", "Windows event artifacts"],
+                roles: ["Forensics technician", "Incident response support", "Investigation assistant"],
+                skills: ["evidence handling", "artifact analysis", "timeline thinking"]
+              },
+              {
+                code: "ITSY 1491",
+                title: "Special Topics in Information Technology / Security",
+                credits: 4,
+                kind: "Core / Flexible",
+                why: "Gives you exposure to timely topics, emerging technologies, or focused skills in security and IT.",
+                success: "This gives you room to learn relevant, current, and practical content based on industry needs.",
+                tools: ["Depends on topic", "Specialized lab tools", "Current security platforms"],
+                roles: ["Varies by topic"],
+                skills: ["adaptability", "emerging technology awareness", "specialized practice"]
+              },
+              {
+                code: "ITSY 2472",
+                title: "Cybersecurity Challenge (Capstone)",
+                credits: 4,
+                kind: "Capstone",
+                why: "This is where you bring everything together through hands-on practice, investigation, documentation, and career-facing work.",
+                success: "In this class, you apply what you have learned across systems, networking, defense, evidence review, and problem-solving in a more realistic way.",
+                tools: ["Splunk", "Windows Event Viewer", "Sysmon", "Wireshark", "XP Cyber Range", "NCL Cyberskyline", "Virtual Machines"],
+                roles: ["SOC analyst", "Junior cybersecurity analyst", "Incident response trainee"],
+                skills: ["SIEM search", "log analysis", "documentation", "portfolio building", "defender mindset"],
+                featured: true
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const curriculumRoot = document.getElementById('curriculum');
+    const detailTitle = document.getElementById('detail-title');
+    const detailCode = document.getElementById('detail-code');
+    const detailBody = document.getElementById('detail-body');
+
+    function badge(text, featured = false) {
+      return `<span class="inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold ${featured ? 'bg-cyan-600 text-white' : 'bg-slate-100 text-slate-700 border border-slate-200'}">${text}</span>`;
+    }
+
+    function renderDetail(course, yearName, semesterName) {
+      detailTitle.textContent = course.title;
+      detailCode.textContent = `${course.code} • ${semesterName} • ${yearName} • ${course.credits} credit${course.credits > 1 ? 's' : ''}`;
+      detailBody.className = 'p-6 details-enter';
+      detailBody.innerHTML = `
+        <div class="space-y-6">
+          <div class="flex flex-wrap gap-2">
+            ${badge(course.kind, course.featured)}
+            ${course.featured ? badge('Featured Capstone', true) : ''}
+          </div>
+
+          <section>
+            <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">What you will learn</h3>
+            <p class="mt-2 text-slate-700 leading-7">${course.why}</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Why this class matters</h3>
+            <p class="mt-2 text-slate-700 leading-7">${course.success}</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Tools you may use</h3>
+            <div class="mt-3 flex flex-wrap gap-2">
+              ${course.tools.map(tool => badge(tool)).join('')}
+            </div>
+          </section>
+
+          <section class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Related roles</h3>
+              <ul class="mt-3 space-y-2 text-slate-700">
+                ${course.roles.map(role => `<li class="flex gap-2"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-cyan-500"></span><span>${role}</span></li>`).join('')}
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Resume language starters</h3>
+              <div class="mt-3 flex flex-wrap gap-2">
+                ${course.skills.map(skill => badge(skill)).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function createCourseButton(course, yearName, semesterName) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = `w-full text-left rounded-2xl border p-4 transition shadow-sm hover:shadow-md hover:-translate-y-0.5 ${course.featured ? 'border-cyan-300 bg-cyan-50' : 'border-slate-200 bg-white'}`;
+      button.innerHTML = `
+        <div class="flex items-start justify-between gap-3">
+          <div>
+            <div class="text-sm font-bold text-slate-900">${course.code}</div>
+            <div class="mt-1 text-slate-700">${course.title}</div>
+          </div>
+          <div class="text-xs font-semibold rounded-full px-2.5 py-1 ${course.featured ? 'bg-cyan-600 text-white' : 'bg-slate-100 text-slate-700'}">${course.credits} cr</div>
+        </div>
+        <div class="mt-3 flex flex-wrap gap-2">
+          ${badge(course.kind, course.featured)}
+          ${course.featured ? badge('Capstone', true) : ''}
+        </div>
+      `;
+      button.addEventListener('click', () => renderDetail(course, yearName, semesterName));
+      return button;
+    }
+
+    curriculum.forEach((yearObj, yearIndex) => {
+      const yearWrap = document.createElement('div');
+      yearWrap.className = 'bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden';
+
+      const yearBtn = document.createElement('button');
+      yearBtn.type = 'button';
+      yearBtn.className = 'w-full flex items-center justify-between px-5 py-4 bg-slate-900 text-white';
+      yearBtn.innerHTML = `
+        <div>
+          <div class="text-xs uppercase tracking-[0.2em] text-cyan-300 font-semibold">Program Map</div>
+          <div class="text-xl font-bold mt-1">${yearObj.year}</div>
+        </div>
+        <div class="text-sm font-semibold">Open / Close</div>
+      `;
+
+      const yearContent = document.createElement('div');
+      yearContent.className = yearIndex === 0 ? 'block p-4 space-y-4' : 'hidden p-4 space-y-4';
+
+      yearBtn.addEventListener('click', () => {
+        yearContent.classList.toggle('hidden');
+      });
+
+      yearObj.semesters.forEach((semesterObj, semIndex) => {
+        const semWrap = document.createElement('div');
+        semWrap.className = 'border border-slate-200 rounded-2xl overflow-hidden';
+
+        const semBtn = document.createElement('button');
+        semBtn.type = 'button';
+        semBtn.className = 'w-full flex items-center justify-between px-4 py-4 bg-slate-50';
+        semBtn.innerHTML = `
+          <div>
+            <div class="font-bold text-slate-900">${semesterObj.name}</div>
+            <div class="text-sm text-slate-500 mt-1">Semester total: ${semesterObj.total} credits</div>
+          </div>
+          <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Open / Close</div>
+        `;
+
+        const semContent = document.createElement('div');
+        semContent.className = semIndex === 0 && yearIndex === 0 ? 'block p-4 bg-white' : 'hidden p-4 bg-white';
+        semContent.innerHTML = '<div class="grid gap-3"></div>';
+        const courseGrid = semContent.firstElementChild;
+
+        semesterObj.courses.forEach(course => courseGrid.appendChild(createCourseButton(course, yearObj.year, semesterObj.name)));
+
+        semBtn.addEventListener('click', () => {
+          semContent.classList.toggle('hidden');
+        });
+
+        semWrap.appendChild(semBtn);
+        semWrap.appendChild(semContent);
+        yearContent.appendChild(semWrap);
+      });
+
+      yearWrap.appendChild(yearBtn);
+      yearWrap.appendChild(yearContent);
+      curriculumRoot.appendChild(yearWrap);
+    });
+
+    // Default selection
+    renderDetail(curriculum[0].semesters[0].courses[0], curriculum[0].year, curriculum[0].semesters[0].name);
+  </script>
+</body>
+</html>
